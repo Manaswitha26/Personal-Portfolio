@@ -16,7 +16,7 @@ export default function Projects() {
           Featured Projects
         </motion.h2>
 
-        <div className="grid md:grid-cols-2 gap-10">
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <motion.article
               key={project.title}

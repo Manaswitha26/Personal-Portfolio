@@ -10,11 +10,18 @@ const caseStudies = {
     note: "The benchmark in the portfolio compares end-time checks for 2,000 fully overlapping rounds: 1,999,000 for a backward scan versus 19,953 for binary search."
   },
   "ai-research-assistant-for-pdfs": {
-    problem: "Readers need a way to locate useful information in lengthy PDF documents and check where an answer came from.",
-    approach: "The project is being developed as a Python question-answering assistant using retrieval-augmented generation (RAG). It retrieves passages relevant to a reader's question and is being extended with source references.",
-    implementation: ["Accept an uploaded PDF as the source document.", "Retrieve passages relevant to the reader's question.", "Use the retrieved context to support question answering.", "Add source references so readers can verify answers against the original document."],
-    results: ["Currently in development.", "Source references are a work in progress.", "No performance metrics are claimed yet."],
-    note: "This case study describes the current project scope; implementation details and evaluation results can be expanded as the project progresses."
+    problem: "Readers need a reliable way to find answers in lengthy PDF documents and verify where those answers came from.",
+    approach: "The application uses retrieval-augmented generation (RAG) to retrieve relevant passages from an uploaded PDF and provide document-grounded responses.",
+    implementation: ["Accept an uploaded PDF as the source document.", "Use semantic retrieval to identify passages relevant to a user's question.", "Provide retrieved context to an LLM to generate a context-aware answer.", "Include source references that help users verify answers against the original document."],
+    results: ["Completed PDF question-answering workflow.", "Semantic retrieval supports document-grounded responses.", "Source references help readers inspect the supporting document passages."],
+    note: "The project focuses on document-grounded question answering and source traceability."
+  },
+  "researchx": {
+    problem: "Research questions often require information from multiple sources, careful evidence review and a clear way to trace conclusions back to supporting material.",
+    approach: "ResearchX coordinates specialised agents in a multi-step research workflow to plan an investigation, retrieve information, extract evidence, analyse findings and review the resulting answer.",
+    implementation: ["Plan a research workflow for a complex user question.", "Retrieve information from connected search and document sources.", "Extract evidence and synthesise structured findings.", "Review candidate claims and surface conflicts, with traceable source references.", "Protect user accounts with password hashing, multi-factor authentication, recovery codes, session management and encryption."],
+    results: ["Implemented a multi-agent research workflow.", "Produces structured research reports with source references and flagged conflicts.", "Includes authentication and account-security capabilities."],
+    note: "The verifier is an LLM-based review step rather than a formal proof system; source references support human verification."
   }
 };
 

@@ -47,7 +47,7 @@ export default function Contact() {
         <div className="grid gap-10 md:grid-cols-2">
           <div className="space-y-5">
             <a href={`mailto:${personalInfo.email}`} className="flex items-center gap-5 rounded-3xl border border-slate-700 bg-slate-900 p-7 transition hover:border-blue-500"><FaEnvelope className="text-3xl text-blue-400" /><div><h3 className="text-lg font-bold">Email</h3><p className="break-all text-slate-400">{personalInfo.email}</p></div></a>
-            <a href={personalInfo.resume} target="_blank" rel="noreferrer" className="flex items-center gap-5 rounded-3xl border border-slate-700 bg-slate-900 p-7 transition hover:border-blue-500"><FaDownload className="text-3xl text-blue-400" /><div><h3 className="text-lg font-bold">Resume</h3><p className="text-slate-400">View / download PDF</p></div></a>
+            <a href="/resume.pdf" target="_blank" rel="noreferrer" className="flex items-center gap-5 rounded-3xl border border-slate-700 bg-slate-900 p-7 transition hover:border-blue-500"><FaDownload className="text-3xl text-blue-400" /><div><h3 className="text-lg font-bold">Resume</h3><p className="text-slate-400">View / download PDF</p></div></a>
             <div className="flex gap-5 pt-3"><a aria-label="GitHub" href={personalInfo.github} target="_blank" rel="noreferrer" className="rounded-full bg-slate-800 p-4 transition hover:bg-blue-600"><FaGithub size={25} /></a><a aria-label="LinkedIn" href={personalInfo.linkedin} target="_blank" rel="noreferrer" className="rounded-full bg-slate-800 p-4 transition hover:bg-blue-600"><FaLinkedin size={25} /></a></div>
           </div>
 

@@ -7,5 +7,5 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/palivela-manaswitha",
   resume: "/resume.pdf",
   description:
-    "Final-year Computer Science student specializing in AI and machine learning. I use Java for algorithmic problem solving and am building a Python assistant that helps readers find answers in uploaded PDFs. Seeking a software engineering internship or a 2027 graduate role.",
+    "Final-year Computer Science student focused on AI/ML engineering. I build retrieval-augmented GenAI tools and multi-agent systems in Python, and solve algorithmic problems in Java. Seeking an AI/ML engineering internship or a 2027 graduate role.",
 };

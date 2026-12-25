@@ -43,7 +43,7 @@ export default function Hero() {
             View Projects
           </a>
           <a
-            href={personalInfo.resume}
+            href="/resume.pdf"
             download="Manaswitha_Palivela_Resume.pdf"
             className="flex items-center gap-2 px-8 py-4 rounded-xl border border-blue-500 hover:bg-blue-600 transition duration-300 font-semibold"
           >
